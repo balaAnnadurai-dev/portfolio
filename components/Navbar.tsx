@@ -32,7 +32,10 @@ export default function Navbar() {
 
   return (
     <nav>
-      <b>Bala.</b>
+      <b className="brand">
+  <img src="/profile.jpg" alt="" width={32} height={32} />
+  Bala.
+</b>
       <div>
         {links.map((id) => (
           <a key={id} href={`#${id}`} className={active === id ? "current" : ""}>{id[0].toUpperCase() + id.slice(1)}</a>

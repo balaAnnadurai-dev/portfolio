@@ -11,7 +11,7 @@ export default function Hero() {
       <p className="lead">{profile.summary}</p>
       <div className="actions">
         <a className="button" href="/resume.pdf" download="Balasubramaniyan_Resume.pdf">Download resume</a>
-        <a className="button ghost" href="/case-study">Read a case study</a>
+        {/* <a className="button ghost" href="/case-study">Read a case study</a> */}
         <a className="button ghost" href={`mailto:${profile.email}`}>Email me</a>
       </div>
       <dl className="stats">
